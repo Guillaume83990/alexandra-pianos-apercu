@@ -507,6 +507,12 @@ a.carte { color: inherit; text-decoration: none; }
 .volet .photo-a-venir { margin-top: 34px; aspect-ratio: 16 / 10; max-width: none; }
 /* 26/11 : ses vraies photos (pose AdSilent, boîtier) à la place des encadrés « Votre photo… » */
 .volet__photo { margin-top: 34px; aspect-ratio: 16 / 10; }
+/* 30/11 : la pose d'un PianoDisc (ses photos) : duo grande + petite, légende dessous */
+.volet__duo { margin-top: 34px; }
+.volet__duo .duo { max-width: 480px; }
+/* 30/11 : son portrait pendant la pose, sous les 4 étapes de l'installation */
+.rendez-vous__photo { width: min(100%, 420px); margin: clamp(40px, 5vw, 64px) auto 0; }
+.rendez-vous__photo .photo { aspect-ratio: 4 / 5; }
 /* 26/11 : photos souvenirs avec des artistes, sous la référence Boris Vian (publiées seulement avec leur accord) */
 .photos-artistes { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(12px, 2vw, 20px); max-width: 640px; margin-top: clamp(28px, 4vw, 44px); }
 .photo-artiste { margin: 0; }
