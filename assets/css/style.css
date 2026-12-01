@@ -1197,3 +1197,113 @@ h1.surtitre { font-weight: 600; }
 .rendez-vous__etapes--quatre { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 1100px) { .rendez-vous__etapes--quatre { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .rendez-vous__etapes--quatre { grid-template-columns: 1fr; } }
+
+/* ---------- 01/12 : textes d'Alexandra sur l'accueil : agrément et « Ils m'ont fait confiance » ---------- */
+.agrement {
+  margin: 26px 0 6px; padding: 12px 0 12px 18px; border-left: 1px solid var(--accent);
+  font: italic 300 clamp(20px, 2vw, 24px)/1.3 var(--titres); color: var(--encre) !important;
+}
+.confiance { padding: clamp(64px, 8vw, 120px) var(--marge); border-top: 1px solid var(--trait); text-align: center; }
+.confiance .corde { margin: 0 auto 30px; width: min(240px, 50%); }
+.confiance__noms {
+  list-style: none; margin: 0 auto; padding: 0; max-width: 1100px;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(22px, 3vw, 40px) clamp(32px, 5vw, 72px);
+}
+.confiance__noms li { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.confiance__noms strong { font: 300 clamp(28px, 3.4vw, 46px)/1.1 var(--titres); color: var(--encre); }
+.confiance__noms span { font-size: 13.5px; line-height: 1.4; color: var(--encre-douce); max-width: 260px; }
+.confiance__lien { margin: clamp(34px, 4vw, 52px) 0 0; }
+.references__sous-titre { margin: 44px 0 4px; font: 600 13px/1.4 var(--texte); letter-spacing: .14em; text-transform: uppercase; color: var(--encre-douce); }
+
+/* 01/12 : questions en sous-titres dans une prestation (texte « Accord et mise au ton » d'Alexandra) */
+.detail__question { margin: 30px 0 8px; font: italic 300 clamp(22px, 2vw, 26px)/1.25 var(--titres); color: var(--encre); }
+.detail__texte p a { color: var(--encre); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+/* 01/12 : listes dans une prestation (texte « L'harmonisation » d'Alexandra) */
+.detail__liste { margin: 4px 0 18px; padding-left: 1.1em; color: var(--encre-douce); }
+.detail__liste li { margin: 0 0 8px; padding-left: 4px; }
+.detail__liste li::marker { color: var(--accent); }
+.detail__liste strong { color: var(--encre); font-weight: 600; }
+/* 01/12 : ses engagements (mémo page 2) */
+.agrement--suite { margin-top: 0; }
+.confiance__engagement { margin: clamp(30px, 4vw, 46px) auto 0; max-width: 640px; font: italic 300 clamp(22px, 2.2vw, 28px)/1.35 var(--titres); color: var(--encre); }
+.parcours__texte > p.agrement:not(.surtitre):not(.a-valider) { font-size: clamp(21px, 2vw, 25px); line-height: 1.35; margin: 26px 0 0; padding: 10px 0 4px 18px; }
+.parcours__texte > p.agrement--suite:not(.surtitre):not(.a-valider) { margin: 0 0 26px; padding: 4px 0 10px 18px; }
+
+/* ---------- 01/12 : « Ma spécialité » (AdSilent et PianoDisc) en haut de l'accueil, demande d'Alexandra ---------- */
+.hero__specialite {
+  display: inline-flex; align-items: center; gap: 10px; margin: 0 0 clamp(14px, 2.4vh, 24px);
+  padding: 8px 16px 8px 12px; border: 1px solid rgba(245, 241, 232, .45); border-radius: 999px;
+  font-size: 13.5px; font-weight: 600; letter-spacing: .02em; color: var(--sur-sombre); text-decoration: none;
+  background: rgba(24, 59, 66, .35); backdrop-filter: blur(4px); transition: background .3s, border-color .3s;
+}
+.hero__specialite:hover { background: rgba(24, 59, 66, .6); border-color: var(--accent-sur-sombre); }
+.hero__specialite .fleche { color: var(--accent-sur-sombre); }
+.hero__specialite-point { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-sur-sombre); box-shadow: 0 0 0 4px rgba(184, 155, 112, .25); }
+.hero:not(.hero--plein) .hero__specialite { color: var(--encre); border-color: var(--trait); background: var(--fond-2); }
+
+.specialite { padding: clamp(72px, 9vw, 140px) var(--marge); background: var(--fond-2); }
+.specialite__tete { max-width: 760px; margin: 0 auto clamp(40px, 5vw, 64px); text-align: center; }
+.specialite__tete .corde { margin-left: auto; margin-right: auto; }
+.specialite__intro { color: var(--encre-douce); font-size: 17px; line-height: 1.7; }
+.specialite__cartes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); max-width: 1180px; margin: 0 auto; }
+.specialite__carte {
+  display: flex; flex-direction: column; padding: 0 0 clamp(24px, 3vw, 34px); background: var(--fond); color: var(--encre);
+  text-decoration: none; border: 1px solid var(--trait); box-shadow: var(--ombre); transition: transform .5s cubic-bezier(.2, .7, .2, 1), box-shadow .5s;
+}
+.specialite__carte:hover { transform: translateY(-4px); box-shadow: 0 32px 60px -30px rgba(24, 59, 66, .45); }
+.specialite__photo { aspect-ratio: 16 / 10; margin: 0 0 24px; overflow: hidden; }
+.specialite__photo img { width: 100%; height: 100%; object-fit: cover; }
+.specialite__photo--pianodisc img { object-position: 50% 42%; }
+.specialite__carte > :not(.specialite__photo) { margin-left: clamp(22px, 3vw, 36px); margin-right: clamp(22px, 3vw, 36px); }
+.specialite__num { font-size: 12.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--encre-douce); }
+.specialite__titre { margin-top: 8px; margin-bottom: 6px; font: 300 clamp(40px, 4.4vw, 60px)/1 var(--titres); }
+.specialite__accroche { margin-top: 0; margin-bottom: 16px; font: italic 300 clamp(20px, 1.9vw, 24px)/1.35 var(--titres); color: var(--encre); }
+.specialite__points { list-style: none; padding: 0; margin-top: 0; margin-bottom: 22px; color: var(--encre-douce); font-size: 15px; }
+.specialite__points li { position: relative; padding: 9px 0 9px 20px; border-top: 1px solid var(--trait); }
+.specialite__points li::before { content: ""; position: absolute; left: 0; top: 18px; width: 8px; height: 1px; background: var(--accent); }
+.specialite__lien { margin-top: auto; font-weight: 600; }
+.specialite__lien .fleche { display: inline-block; transition: transform .3s; color: var(--accent); }
+.specialite__carte:hover .specialite__lien .fleche { transform: translateX(4px); }
+.specialite__pied { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 28px; max-width: 1180px; margin: clamp(32px, 4vw, 52px) auto 0; text-align: center; }
+.specialite__pied p { margin: 0; color: var(--encre-douce); }
+@media (max-width: 760px) {
+  .specialite__cartes { grid-template-columns: 1fr; }
+  .hero__specialite { font-size: 12.5px; padding: 7px 14px 7px 11px; }
+}
+@media (prefers-reduced-motion: reduce) { .specialite__carte, .specialite__carte:hover { transform: none; transition: none; } }
+.hero__specialite-court { display: none; }
+@media (max-width: 520px) { .hero__specialite-long { display: none; } .hero__specialite-court { display: inline; } }
+
+/* ---------- 01/12 : prestations de l'accueil : une photo différente par ligne, texte toujours lisible ----------
+   Grand écran (> 1100 px) : la photo vit dans sa colonne à droite et change à chaque ligne (jamais sur le texte).
+   Tablette : chaque ligne a SA photo à gauche du texte. Téléphone : la photo au-dessus du texte. */
+.portee__vignette { display: none; position: relative; overflow: hidden; aspect-ratio: 4 / 3; background: var(--fond); }
+.portee__vignette img { display: block; width: 100%; height: 100%; object-fit: cover; }
+[data-cadrage="prest-accord"], [data-cadre-img="prest-accord"] { object-position: 40% 45%; }
+[data-cadrage="prest-reglages"], [data-cadre-img="prest-reglages"] { object-position: 45% 45%; }
+[data-cadrage="prest-harmo-marteaux"], [data-cadre-img="prest-harmo-marteaux"] { object-position: 55% 62%; }
+[data-cadrage="prest-preparation"], [data-cadre-img="prest-preparation"] { object-position: 55% 74%; }
+[data-cadrage="ref-steinway-1900"], [data-cadre-img="ref-steinway-1900"] { object-position: 50% 45%; }
+@media (max-width: 1100px) {
+  .portee { grid-template-columns: 1fr; }
+  .portee__colonne { display: none; }
+  .portee__liste { display: block; }
+  .portee__ligne {
+    grid-template-columns: minmax(190px, 36%) minmax(0, 1fr) 24px; grid-template-rows: auto auto 1fr;
+    column-gap: clamp(22px, 3.5vw, 44px); row-gap: 8px; padding: clamp(22px, 3vw, 34px) 0; align-items: start;
+  }
+  .portee__vignette { display: block; grid-column: 1; grid-row: 1 / span 3; }
+  .portee__num { grid-column: 2; grid-row: 1; font-size: 22px; }
+  .portee__nom { grid-column: 2; grid-row: 2; font-size: calc(clamp(32px, 4.6vw, 46px) * var(--titre-echelle)); }
+  .portee__detail { grid-column: 2; grid-row: 3; }
+  .portee__fleche { grid-column: 3; grid-row: 1; }
+}
+@media (max-width: 600px) {
+  .portee__ligne { grid-template-columns: 34px minmax(0, 1fr) 24px; grid-template-rows: auto auto auto; column-gap: 12px; row-gap: 6px; padding: 22px 0 26px; }
+  .portee__vignette { grid-column: 1 / -1; grid-row: 1; aspect-ratio: 16 / 10; margin-bottom: 14px; }
+  .portee__num { grid-column: 1; grid-row: 2; align-self: center; font-size: 20px; }
+  .portee__nom { grid-column: 2; grid-row: 2; align-self: center; font-size: calc(32px * var(--titre-echelle)); }
+  .portee__fleche { grid-column: 3; grid-row: 2; align-self: center; }
+  .portee__detail { grid-column: 2 / -1; grid-row: 3; }
+  .portee__ligne:hover .portee__nom, .portee__ligne:focus-visible .portee__nom { transform: none; }
+}

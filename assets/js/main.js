@@ -512,6 +512,13 @@
     lignes.forEach(function (l, i) {
       l.addEventListener('mouseenter', function () { if (cordesPortee[i + 1] && cordesPortee[i + 1].tendue) cordesPortee[i + 1].pincer(6); });
     });
+    // 01/12 : tablette et téléphone : chaque ligne a sa propre photo, dévoilée par un rideau au défilement
+    portee.querySelectorAll('[data-vignette]').forEach(function (v) {
+      gsap.fromTo(v, { clipPath: 'inset(0% 0% 100% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.3, ease: 'expo.out',
+        scrollTrigger: { trigger: v, start: 'top 90%', once: true } });
+      gsap.fromTo(v.querySelector('img'), { scale: 1.14 }, { scale: 1, duration: 1.8, ease: 'expo.out',
+        scrollTrigger: { trigger: v, start: 'top 90%', once: true } });
+    });
     var cadre = portee.querySelector('[data-cadre]');
     if (cadre) {
       var images = {};

@@ -11,7 +11,7 @@
 ## Pages
 
 - [Accueil](https://www.alexandrapianos.com/) : présentation, savoir-faire, conseils et zone d'intervention
-- [Prestations](https://www.alexandrapianos.com/prestations.html) : accord, entretien (réglages, harmonisation), préparation et réparation de pianos ; conseils pour préserver un piano ; questions fréquentes
+- [Prestations](https://www.alexandrapianos.com/prestations.html) : accord et mise au ton, révision et réglage de la mécanique (la mécanique part une à deux semaines à l'atelier, le piano reste chez vous), harmonisation (deux journées à domicile), préparation et réparation de pianos ; conseils pour préserver un piano ; questions fréquentes
 - [Silencieux et connecté](https://www.alexandrapianos.com/silencieux-et-connecte.html) : pose de boîtiers AdSilent (piano silencieux : jouer au casque à toute heure, enregistrer, Bluetooth) et de systèmes PianoDisc qui font jouer le piano tout seul, avec son propre son ; installation, questions fréquentes
 - [Parcours et références](https://www.alexandrapianos.com/parcours-et-references.html) : parcours d'Alexandra et instruments confiés
 - [Zone d'intervention](https://www.alexandrapianos.com/zone-d-intervention.html) : communes desservies dans le Golfe de Saint-Tropez
@@ -19,13 +19,19 @@
 
 ## Questions fréquentes
 
-- Tous les combien faut-il accorder un piano ? Une à deux fois par an, au rythme des saisons : au printemps, après la période humide, puis en automne, après les fortes chaleurs. Un piano neuf se désaccorde plus vite et demande des accords plus fréquents les premières années.
+- Tous les combien faut-il accorder un piano ? Au minimum une fois par an, et idéalement deux : au début et à la fin de la période de chauffage, quand l'air passe de l'humide au sec, puis du sec à l'humide. Un piano neuf se désaccorde plus vite et demande des accords plus fréquents les premières années.
+- Que faire si mon piano n'a pas été accordé depuis longtemps ? Il a sans doute beaucoup baissé. Je fais alors une mise au ton : je remonte les cordes progressivement, en plusieurs étapes, jusqu'au diapason, pour que l'accord soit stable et dure.
+- À quoi reconnaît-on un bon accordeur de piano ? Un bon technicien accorde votre piano de façon juste, harmonieuse et durable. Il prend aussi le temps de vous expliquer l'état de la mécanique et de vous conseiller sur l'entretien de votre instrument.
 - Faut-il accorder un piano après un déménagement ? Oui. Un piano qui a été déplacé doit être accordé.
+- Pourquoi un piano se désaccorde-t-il ? Un piano, c'est près de 18 tonnes de tension de cordes et des milliers de pièces qui doivent travailler ensemble, dans un instrument en bois qui vit au rythme des saisons. Température, humidité, chauffage : tout modifie la tension des cordes.
 - Où placer son piano dans la maison ? À 10 à 20 cm d'un mur intérieur, jamais d'un mur extérieur. Loin du soleil direct (baie vitrée, véranda), des courants d'air et des sources de chaleur comme une cheminée ou un poêle.
 - Quelle température et quelle humidité pour un piano ? Une température stable, entre 16 et 22 °C, et une hygrométrie de 45 à 65 %.
 - Comment nettoyer un piano sans le rayer ? Avec un chiffon microfibre très doux et propre, passé délicatement, sans appuyer. Le produit d'entretien se met sur le chiffon, jamais directement sur le piano.
-- Pourquoi faire régler la mécanique de son piano ? Avec le temps, les feutres d'un piano se tassent et les réglages évoluent. Chaque note comporte jusqu'à 15 points de réglage. Un contrôle régulier permet de corriger l'usure et de conserver un toucher précis et homogène.
-- À quoi sert l'harmonisation d'un piano ? L'harmonisation permet de retrouver la qualité musicale d'origine du piano. Elle équilibre la puissance et le timbre de chaque note, du pianissimo au forte, afin de révéler toute la richesse sonore de l'instrument. Elle passe notamment par le ponçage des marteaux.
+- Pourquoi faire régler la mécanique de son piano ? Après de nombreuses années de jeu, le toucher perd en précision : le son devient claquant, un peu agressif, et les nuances ne sont plus possibles. La mécanique contient de nombreux feutres qui se tassent et s'usent avec le temps, et chaque note comporte jusqu'à 15 points de réglage. Un réglage corrige l'usure et rend un toucher précis et homogène.
+- Faut-il déplacer le piano pour réviser la mécanique ? Non. Votre piano reste chez vous : seuls la mécanique et le clavier partent à l'atelier, une à deux semaines. À leur retour, une journée complète est consacrée au réglage final, à l'accord et à l'harmonisation.
+- À quoi sert l'harmonisation d'un piano ? Harmoniser, c'est régler le timbre de l'instrument. L'harmonisation donne un timbre qui évolue avec le jeu, rond, chaud et calme quand on joue doucement, riche, brillant et généreux quand on joue fort, et un son égal d'une note à l'autre. Elle passe par le travail des marteaux.
+- Combien de temps dure une harmonisation de piano ? Deux journées, chez vous : dépoussiérage du piano, de la table d'harmonie et de la mécanique, vérification des réglages principaux, ponçage et mise en forme des marteaux, accordage, puis le travail sur les marteaux pour construire le timbre.
+- Peut-on harmoniser un piano droit ? Oui. Si l'état de réglage est satisfaisant, un ponçage des marteaux, sans démontage, et une harmonisation redonnent des couleurs à votre piano droit : les sonorités claquantes, agressives ou métalliques laissent place à un son chaleureux, vivant et bien égal. Tout se fait chez vous.
 - Peut-on réparer un éclat ou une rayure sur le vernis d'un piano ? Oui, la remise en état est possible à domicile, lorsque les conditions le permettent, grâce à une résine polyester, pour retrouver une finition homogène et la brillance d'origine.
 - Quel produit pour entretenir un piano laqué ? Je propose un produit spécialement conçu pour les pianos laqués polyester : il redonne de la brillance, élimine les traces, protège et ignifuge la surface. Le flacon de 125 ml, environ un an d'utilisation, coûte 22,50 €.
 - Comment réduire l'écho autour d'un piano ? La qualité du son dépend aussi de l'acoustique de la pièce. Des panneaux acoustiques sur mesure permettent de réduire résonance et réverbération, pour un son plus feutré et équilibré.
